@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1E3A8A"/>
+      <stop offset="1" stop-color="#475569"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#sky)"/>
+  <path d="M0 320 L160 240 L320 290 L500 220 L680 280 L800 250 L800 450 L0 450 Z" fill="#1E3A8A" opacity="0.7"/>
+  <path d="M0 360 L120 320 L260 350 L420 310 L600 340 L800 320 L800 450 L0 450 Z" fill="#0F172A" opacity="0.85"/>
+  <text x="400" y="430" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#94A3B8" letter-spacing="2">LAND · REPLACE</text>
+</svg>
